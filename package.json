@@ -1,0 +1,9 @@
+{
+  "name": "attend-system",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "serve": "npx --yes firebase-tools emulators:start --only hosting",
+    "deploy": "npx --yes firebase-tools deploy --only hosting --project project-680e3b44-b31a-48c9-a2b --non-interactive"
+  }
+}

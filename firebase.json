@@ -1,0 +1,19 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      "**/.*",
+      "**/node_modules/**",
+      "firebase-debug.log",
+      "firebase-debug.*.log",
+      "README-*.md",
+      "supabase-setup.sql",
+      "Dockerfile",
+      "nginx.conf",
+      ".dockerignore",
+      "red/**"
+    ]
+  }
+}
